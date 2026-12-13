@@ -1,9 +1,3 @@
-## Hi there Ammar this side👋
-
-<!--
-**ammarcraft/ammarcraft** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
 <div align="center">
 
 <!-- CUSTOM HERO BANNER -->
@@ -122,24 +116,45 @@ Here are some ideas to get you started:
 
 ---
 
-### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Call%20Me%20Hand.png" alt="Connect" width="26" /> Connect With Me • Baat-Cheet Karte Hain!
-
-<p align="center">
-  <a href="mailto:ammarkhan6211@gmail.com"><img src="https://img.shields.io/badge/Email-ammarkhan6211%40gmail.com-11131A?style=for-the-badge&logo=gmail&logoColor=E11D48" /></a>
-  <a href="https://www.hackerrank.com/profile/ammar_mulla_it"><img src="https://img.shields.io/badge/HackerRank-4★_SQL_%7C_2★_Java-11131A?style=for-the-badge&logo=hackerrank&logoColor=E5E7EB" /></a>
-  <a href="https://github.com/ammarcraft"><img src="https://img.shields.io/badge/GitHub-ammarcraft-11131A?style=for-the-badge&logo=github&logoColor=E11D48" /></a>
-  <img src="https://komarev.com/ghpvc/?username=ammarcraft&color=e11d48&labelColor=11131a&style=for-the-badge&label=Profile+Views" alt="Profile Views" />
-</p>
+### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Call%20Me%20Hand.png" alt="Connect" width="26" /> • Connect With Me • Baat-Cheet Karte Hain!
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Activities/Sparkles.png" alt="Sparkles" width="20" /> <i>"Stay humble, code hard, keep crafting."</i> <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Activities/Sparkles.png" alt="Sparkles" width="20" />
+  <table width="100%">
+    <tr>
+      <td width="50%" align="left">
+        <code>01 // DIRECT_COMMS</code><br/>
+        <b>Hackathons, Collabs & Projects</b><br/><br/>
+        <a href="mailto:ammarkhan6211@gmail.com">
+          <img src="https://img.shields.io/badge/EMAIL-ammarkhan6211%40gmail.com-0D1017?style=for-the-badge&logo=gmail&logoColor=FB7185" alt="Email" />
+        </a>
+      </td>
+      <td width="50%" align="left">
+        <code>02 // PROBLEM_SOLVING_ARENA</code><br/>
+        <b>4★ SQL &amp; 2★ Java Certified</b><br/><br/>
+        <a href="https://www.hackerrank.com/profile/ammar_mulla_it">
+          <img src="https://img.shields.io/badge/HACKERRANK-%40ammar__mulla__it-0D1017?style=for-the-badge&logo=hackerrank&logoColor=2DD4BF" alt="HackerRank" />
+        </a>
+      </td>
+    </tr>
+    <tr>
+      <td width="50%" align="left">
+        <code>03 // OPEN_SOURCE_NODE</code><br/>
+        <b>Repositories, Pull Requests &amp; Builds</b><br/><br/>
+        <a href="https://github.com/ammarcraft">
+          <img src="https://img.shields.io/badge/GITHUB-%40ammarcraft-0D1017?style=for-the-badge&logo=github&logoColor=FBBF24" alt="GitHub" />
+        </a>
+      </td>
+      <td width="50%" align="left">
+        <code>04 // NODE_TELEMETRY</code><br/>
+        <b>Live Profile Traffic &amp; Ping</b><br/><br/>
+        <img src="https://komarev.com/ghpvc/?username=ammarcraft&color=2dd4bf&labelColor=0d1017&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
+      </td>
+    </tr>
+  </table>
+
+  <br/>
+
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Activities/Sparkles.png" alt="Sparkles" width="20" />
+  <code>[// AMMARCRAFT_NODE • STAY HUMBLE, CODE HARD, KEEP CRAFTING ]</code>
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Activities/Sparkles.png" alt="Sparkles" width="20" />
 </div>
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
