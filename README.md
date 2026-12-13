@@ -3,7 +3,7 @@ Hi, there *Ammar* this side
 <div align="center">
 
 <!-- CUSTOM HERO BANNER -->
-<img src="banner.png" alt="Ammarcraft Banner" width="100%" />
+<img src="banner1.png" alt="Ammarcraft Banner" width="100%" />
 
 <br/>
 
